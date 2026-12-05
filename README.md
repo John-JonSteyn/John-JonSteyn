@@ -20,7 +20,9 @@ I explore these subjects through software projects, independent research and exp
 
 ## Featured Research
 
-### [Alzheimer's Brain-Age Representation Analysis](https://github.com/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis)
+### [Alzheimer’s Brain-Age Representation Analysis](https://github.com/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis)
+
+**[Published paper](https://doi.org/10.34190/icair.7.1.5549)** · [ICAIR 2026 proceedings](https://papers.academic-conferences.org/index.php/icair/issue/view/71)
 
 A reproducible structural MRI study examining how brain-age representation shapes Alzheimer’s diagnostic and cognitive utility. The analysis compares scalar whole-brain gaps, anatomically resolved regional gaps, and raw FastSurfer morphometry within a CN-trained, subject-level out-of-fold framework, supported by demographic and structural baselines and sensitivity analyses for age-bias correction and reconstruction quality. The findings show that preserving regional structure recovers diagnostic and cognitive information lost through scalar compression.
 
